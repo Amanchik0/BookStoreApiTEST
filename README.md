@@ -91,3 +91,13 @@ curl -X PUT http://localhost:8080/api/v1/books/1 \
 curl -X DELETE http://localhost:8080/api/v1/books/1
 ```
 
+### В корне также надо создать .env файл ( на всякий случай ))) 
+SERVER_HOST=localhost
+SERVER_PORT=8080
+
+DB_HOST=localhost
+DB_PORT=5432
+DB_USER=postgres
+DB_PASSWORD=password
+DB_NAME=bookstore
+DB_SSLMODE=disable
