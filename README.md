@@ -28,7 +28,7 @@ docker-compose build --no-cache
 docker-compose up -d
 ```
 
-## 📝 Примеры использования
+## Примеры
 
 ### Создание книги (POST)
 
@@ -91,18 +91,3 @@ curl -X PUT http://localhost:8080/api/v1/books/1 \
 curl -X DELETE http://localhost:8080/api/v1/books/1
 ```
 
-## 🗄 База данных
-
-Приложение использует PostgreSQL с следующей схемой:
-
-**Таблица `books`:**
-- `id` — уникальный идентификатор (SERIAL)
-- `book_name` — название книги (VARCHAR)
-- `book_author` — автор книги (VARCHAR)
-- `book_year` — год издания (INTEGER, 1000-2024)
-- `book_description` — описание книги (TEXT)
-- `book_category` — категория книги (VARCHAR)
-- `book_image` — URL изображения обложки (VARCHAR)
-- `book_pages` — количество страниц (INTEGER, 1-10000)
-- `created_at` — дата создания записи (TIMESTAMP)
-- `updated_at` — дата последнего обновления (TIMESTAMP)
